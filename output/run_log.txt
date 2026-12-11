@@ -1,0 +1,38 @@
+Spacecraft rows: 125 
+Launches: 112 
+PSLV and GSLV launches used for the RQ: 63 
+
+Contingency table (launches):
+              Vehicle
+Outcome        PSLV GSLV Sum
+  Successful     46   11  57
+  Unsuccessful    2    4   6
+  Sum            48   15  63
+
+Percentage of launches within each vehicle:
+              Vehicle
+Outcome        PSLV GSLV
+  Successful   95.8 73.3
+  Unsuccessful  4.2 26.7
+
+Saved Figure 1 (normalised stacked bar chart).
+
+Pearson's chi-squared test with Yates' continuity correction:
+
+	Pearson's Chi-squared test with Yates' continuity correction
+
+data:  counts
+X-squared = 4.3572, df = 1, p-value = 0.03685
+
+Expected counts if H0 were true:
+              Vehicle
+Outcome         PSLV  GSLV
+  Successful   43.43 13.57
+  Unsuccessful  4.57  1.43
+Cells with an expected count below 5: 2 of 4
+
+Same test with a simulated p-value (10,000 tables), as a check on the small cells:
+p-value = 0.0248 
+
+Decision at alpha = 0.05: Reject H0 
+Saved Figure 2 (launch timeline).
