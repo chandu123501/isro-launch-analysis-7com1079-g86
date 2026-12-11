@@ -3,4 +3,5 @@ dir.create("output", showWarnings = FALSE)
 
 sink("output/run_log.txt", split = TRUE)
 source("R/01_load_clean.R")
+source("R/02_contingency_table.R")
 sink()
