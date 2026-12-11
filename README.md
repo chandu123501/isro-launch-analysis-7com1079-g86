@@ -21,6 +21,10 @@ Things to know before using it:
 - Variables used: launch vehicle (nominal, independent: PSLV or GSLV) and launch outcome (nominal, dependent: successful or unsuccessful).
 - GSLV Mk III / LVM3 is counted as its own vehicle, not as GSLV.
 
+## Result
+
+Of 48 PSLV launches, 46 were successful (95.8%); of 15 GSLV launches, 11 were (73.3%). Pearson's chi-squared test with Yates' continuity correction gave X-squared = 4.36, df = 1, p = 0.037, so we reject H0. Two expected counts are below 5, so we also checked the p-value by simulation (p = 0.025), which agrees.
+
 ## How to run
 
 Open `isro-launch-analysis-7com1079-g86.Rproj` in RStudio and source `run_all.R`. It uses base R only and writes figures to `figures/` and tables and the console log to `output/`.
